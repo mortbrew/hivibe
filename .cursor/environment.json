@@ -1,0 +1,4 @@
+{
+  "name": "hivibe",
+  "install": "bash .cursor/install.sh"
+}

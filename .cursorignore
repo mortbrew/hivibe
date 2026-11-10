@@ -1,0 +1,40 @@
+# Build output
+target/
+**/target/
+build/
+dist/
+out/
+
+# Caches
+.cache/
+**/.cache/
+.cargo/
+
+# Logs
+*.log
+
+# Exports and large local data
+exports/
+export/
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Downloaded media and album art
+downloads/
+media/
+art/
+cache/art/
+cache/media/
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.opus
+*.wav
+*.aac
+*.wma
+*.alac
+*.aiff
+*.ape
