@@ -2,6 +2,8 @@
 
 Keyboard-first, Plexamp-style Plex music player as a terminal UI. Rust and [ratatui](https://github.com/ratatui/ratatui). Shared UI behavior (themes, theme picker, self-update) comes from [vibekit](https://github.com/mortbrew/vibekit).
 
+Check vision.md before deciding a change; escalate anything it doesn't clearly cover (Captain decision hold).
+
 Vibekit keys: `Q` quits, `Esc` closes the top dialog, `?` opens help. Dialogs dim the background.
 
 ## Build and test
